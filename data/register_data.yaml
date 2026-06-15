@@ -1,0 +1,50 @@
+# 用户注册测试数据
+
+# 有效的注册用户（动态邮箱）
+valid_user:
+  firstname: "Test"
+  lastname: "User"
+  email_prefix: "testuser"
+  password: "123456"
+  newsletter: false
+
+# 已存在的用户（用于测试重复注册）
+existing_user:
+  firstname: "Existing"
+  lastname: "User"
+  email: "existing@example.com"
+  password: "123456"
+
+# 无效数据场景（用于参数化测试）
+invalid_scenarios:
+  - name: "missing_firstname"
+    firstname: ""
+    lastname: "User"
+    email_prefix: "test_missing_fn"
+    password: "123456"
+    newsletter: false
+    expected_error_keyword: "first name"
+
+  - name: "missing_lastname"
+    firstname: "Test"
+    lastname: ""
+    email_prefix: "test_missing_ln"
+    password: "123456"
+    newsletter: false
+    expected_error_keyword: "last name"
+
+  - name: "invalid_email"
+    firstname: "Test"
+    lastname: "User"
+    email: "invalid-email"  # 直接给无效值，不用动态
+    password: "123456"
+    newsletter: false
+    expected_error_keyword: "e-mail"
+
+  - name: "short_password"
+    firstname: "Test"
+    lastname: "User"
+    email_prefix: "test_short_pwd"
+    password: "123"
+    newsletter: false
+    expected_error_keyword: "password"

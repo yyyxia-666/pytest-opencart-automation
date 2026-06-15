@@ -1,0 +1,23 @@
+# 商品测试数据
+products:
+  iphone:
+    name: "iPhone"
+    keyword: "iPhone"
+    expected_in_cart: "iPhone"
+
+  macbook:
+    name: "MacBook"
+    keyword: "MacBook"
+    expected_in_cart: "MacBook"
+
+  apple_cinema:
+    name: "Apple Cinema"
+    keyword: "Apple Cinema"
+    expected_in_cart: "Apple Cinema 30"
+
+# 无效搜索词
+invalid_keywords:
+    - "xxxxxxxxxxxxx"
+    - "!@#$%^&*()"
+    - "zzzzzzzzzzzzz"
+    - "qwertyuiopasdfghjkl"

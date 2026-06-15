@@ -1,0 +1,14 @@
+# 有效用户（需要先在 OpenCart 注册这个账号）
+valid_user:
+  email: "123456@qq.com"      # 改成你注册的真实邮箱
+  password: "123456"              # 改成你的真实密码
+
+# 无效密码
+invalid_password:
+  email: "test@example.com"
+  password: "wrongpassword"
+
+# 空邮箱
+empty_email:
+  email: ""
+  password: "123456"
